@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[Club Name] - الرئيسية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Header -->
+    <header class="top-header">
+        <div class="left">
+            <i class="fas fa-bars hamburger"></i>
+            <img src="WhatsApp Image 2026-01-03 at 2.13.41 AM.jpeg" alt="لوجو [Club Name]" class="logo">
+        </div>
+        <div class="right">
+            <div class="links">
+                <a href="index.html">الرئيسية</a>
+                <a href="players-men.html">الفريق الرجالي</a>
+                <a href="players-women.html">الفريق النسائي</a>
+                <a href="news.html">الأخبار</a>
+                <a href="attendance.html">حضور اللاعبين</a>
+                <a href="fixtures.html">مواعيدنا</a>
+                <a href="coaches.html">المدربين</a>
+            </div>
+            <div class="goal-animation" id="goalAnim">
+                <div class="ball"></div>
+                <div class="net"></div>
+                <div class="goal-post left"></div>
+                <div class="goal-post right"></div>
+                <div class="goal-text">GOAL!</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <img src="—Pngtree—football soccer soccer player dribbling_15460323.png" alt="لاعب الفريق">
+        <div class="hero-text">
+            <h1>الفريق يستعد بقوة للمباراة القادمة</h1>
+            <p>تركيز كبير من الجهاز الفني واللاعبين من أجل تحقيق الفوز وإسعاد الجماهير</p>
+        </div>
+    </section>
+
+    <!-- News Grid -->
+    <section class="news-section">
+        <div class="news-grid">
+
+            <div class="news-card">
+                <img src="data:image/jpeg;base64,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" alt="تدريبات الفريق">
+                <div class="card-text">
+                    <h3>تدريبات قوية استعدادًا للمواجهة المقبلة</h3>
+                    <p>خاض الفريق مرانًا مكثفًا اليوم ركز خلاله الجهاز الفني على الجوانب البدنية والخططية.</p>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjtK73I7yu4cvkEMeny178F0h2AQn0ob8p_Q&s" alt="تصريحات المدرب">
+                <div class="card-text">
+                    <h3>المدير الفني: هدفنا الفوز وتقديم أداء مشرف</h3>
+                    <p>أكد المدير الفني ثقته في اللاعبين وقدرتهم على تحقيق نتيجة إيجابية في اللقاء القادم.</p>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrbQ4WAStwa_GKH9HQbVy-B65XIsznYZ7cbQ&s" alt="جاهزية اللاعبين">
+                <div class="card-text">
+                    <h3>جاهزية كاملة لجميع اللاعبين قبل المباراة</h3>
+                    <p>شهدت التدريبات مشاركة جميع اللاعبين دون إصابات، مما يمنح الفريق دفعة قوية.</p>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZVJYKvvfTZrv3H7IG6pkFDtSmn8pWIhlmOw&s" alt="جماهير النادي">
+                <div class="card-text">
+                    <h3>الجماهير تواصل دعمها قبل المواجهة المنتظرة</h3>
+                    <p>وجه النادي رسالة شكر لجماهيره على الدعم المستمر والوقوف خلف الفريق.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+</body>
+</html>
